@@ -1,0 +1,46 @@
+# Yalnız aşağıda "!" ile açılanlar repoya girer.
+/*
+!/README.md
+!/KAYNAKLAR.md
+!/DEVAM.md
+!/spec.md
+!/.gitignore
+!/.gitattributes
+!/belge/
+!/kod/
+__pycache__/
+!/ref/
+/ref/*
+!/ref/olcum/
+!/ref/*.py
+!/cikti/
+/cikti/*
+!/cikti/Havalan 2K60.mp4
+!/cikti/Havalan 2K60 anlatımlı.mp4
+!/cikti/voiceover_tr.wav
+!/varlik/
+/varlik/*
+!/varlik/anlatim_ses.wav
+!/varlik/arka_brulor.jpg
+!/varlik/buzdoku.png
+!/varlik/kara.png
+!/varlik/land.json
+!/varlik/lucide.json
+!/varlik/font/
+!/varlik/foto/
+!/varlik/logo/
+!/varlik/uyg/
+!/varlik/balon/
+!/varlik/brulor/
+!/varlik/gok/
+/varlik/gok/*
+!/varlik/gok/katman_*.png
+!/varlik/gok/*.py
+!/varlik/gok/s/
+/varlik/gok/s/*
+!/varlik/gok/s/4MT2FRBJ88.jpg
+!/varlik/gok/ph/
+/varlik/gok/ph/*
+!/varlik/gok/ph/k16.png
+!/varlik/gok/ph/k8.png
+!/varlik/gok/ph/*.py

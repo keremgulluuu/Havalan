@@ -1,0 +1,3 @@
+sahne({ad:'dn',a:9001,b:9001,z:99,kur(k){const o={};o.z=zemin(k);const im=h('img.a',k,'',{left:'60px',top:'60px',width:'1100px',height:'620px',borderRadius:'60px',objectFit:'cover'});im.src=plaka('s03',750);o.l=new Logo(k);o.l.koy(610,360,860);o.l.renk([[0,'#fff'],[1,'#fff']]);o.m=new Logo(k);o.m.koy(1480,820,760);o.m.renk(PEMBE_L);
+ ['pembe','lime','gok','sari','mavi'].forEach((r,i)=>{const w=h('div.a',k);T(w,{x:1260+i*130,y:520});kutu(w,r,['compass','calendar','scale','users','shield-check'][i],112);});
+ [[100,120],[900,470],[60,480]].forEach(([x,y],i)=>{const c=cam(k,250,250,74);T(c,{x,y,rz:[5,-6,3][i]});});return o;},ciz(f,o){zeminCiz(o.z,900);}});

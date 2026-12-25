@@ -1,0 +1,3 @@
+#!/bin/bash
+# kiyas + hata varsa resmi okuma uyarısı: ks.sh out cols w kareler...
+python kiyas.py "$@" > /tmp/ks.txt 2>&1 && tail -2 /tmp/ks.txt || { grep -a "HATA\|rror" /tmp/ks.txt | cut -c1-220 | head -5; echo "### ESKI RESIM - OKUMA"; }
